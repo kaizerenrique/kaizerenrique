@@ -4,12 +4,11 @@
 
 ### Backend Developer & Linux SysAdmin
 
-Apasionado por construir soluciones backend robustas con **Laravel/PHP** y desplegarlas en servidores **Linux**. También automatizo tareas con **Python/Bash** y exploro el desarrollo móvil con **Kotlin**.
+Apasionado por construir soluciones backend robustas con **Laravel/PHP** y desplegarlas en servidores **Linux**. También automatizo tareas con **Python/Bash** y exploro el desarrollo con **Java**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-kaizerenrique-181717?style=for-the-badge&logo=github)](https://github.com/kaizerenrique/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-[TU_LINKEDIN]-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/[TU_LINKEDIN]/)
-[![Email](https://img.shields.io/badge/Email-[TU_CORREO]-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[TU_CORREO])
-[![Portafolio](https://img.shields.io/badge/Portafolio-[TU_URL]-0A0A0A?style=for-the-badge&logo=google-chrome&logoColor=white)](https://[TU_URL])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-oliverenriquegomez-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/oliverenriquegomez/)
+[![Email](https://img.shields.io/badge/Email-kayserenrique@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kayserenrique@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=kaizerenrique&label=Visitas%20al%20perfil&color=0e75b6&style=flat)
 
@@ -19,7 +18,7 @@ Apasionado por construir soluciones backend robustas con **Laravel/PHP** y despl
 
 ## 🚀 Sobre mí
 
-- 🔭 Actualmente trabajando en **SistemaGremioLinhir**, un sistema de gestión para gremios de Albion Online.
+- 🔭 Actualmente trabajando en el ecosistema **Linhir**: la **web de gestión de gremios** y sus **bots asistentes** para Albion Online.
 - 🌱 Profundizando en **arquitectura backend, Laravel, DevOps y administración de servidores Linux**.
 - 💬 Pregúntame sobre **PHP/Laravel, Nginx, VPS, DigitalOcean, integraciones de APIs y automatización con Python/Bash**.
 - 🧩 He publicado paquetes PHP en **Packagist** y mantengo proyectos open source orientados a necesidades reales.
@@ -36,7 +35,6 @@ Apasionado por construir soluciones backend robustas con **Laravel/PHP** y despl
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -49,11 +47,27 @@ Apasionado por construir soluciones backend robustas con **Laravel/PHP** y despl
 
 ## 📌 Proyectos destacados
 
-### 🏰 SistemaGremioLinhir
-Sistema de gestión para un gremio de **Albion Online** desarrollado con **Laravel + Blade**. Incluye autenticación con Discord OAuth2, integración con la API de Albion Online, análisis de batallas, sistema de puntos, gestión financiera y comandos programados.
+### 🏰 Linhir
+Ecosistema de gestión para un gremio de **Albion Online**, compuesto por una aplicación web y bots de Discord.
 
+**Aplicación web — Sistema de gestión**
+Desarrollada con **Laravel + Blade**. Incluye autenticación con Discord OAuth2, integración con la API de Albion Online, análisis de batallas, sistema de puntos, gestión financiera y comandos programados.
 - 🔗 Repositorio: [kaizerenrique/SistemaGremioLinhir](https://github.com/kaizerenrique/SistemaGremioLinhir)
-- 📱 Versión móvil en Kotlin: [kaizerenrique/SistemaGremioLinhirMovil](https://github.com/kaizerenrique/SistemaGremioLinhirMovil)
+
+**Bots del ecosistema Linhir**
+
+- ✅ **LINHIR-ASSISTANT-BOT** — Bot asistente **integrado con la web de Linhir**.
+  🔗 [kaizerenrique/LINHIR-ASSISTANT-BOT](https://github.com/kaizerenrique/LINHIR-ASSISTANT-BOT)
+
+- 🚧 **Linhir_Cofres_Bot** — Bot para la gestión de cofres del gremio. **Aún no está integrado con la web**; su integración está planificada para una próxima etapa del ecosistema Linhir.
+  🔗 [kaizerenrique/Linhir_Cofres_Bot](https://github.com/kaizerenrique/Linhir_Cofres_Bot)
+
+### 🛡️ BOT_TAREAS_GREMIALES
+Bot de Discord para la gestión de tareas gremiales, actualmente en uso por el gremio **Tekai**.
+
+- 🗄️ **Base de datos propia**, independiente de la web de Linhir.
+- 📤 **Exportable y adaptable** a cualquier gremio: puede desplegarse con su propia configuración sin depender del ecosistema Linhir.
+- 🔗 Repositorio: [kaizerenrique/BOT_TAREAS_GREMIALES](https://github.com/kaizerenrique/BOT_TAREAS_GREMIALES)
 
 ### 💵 Consultabcv
 Paquete PHP/Laravel para consultar el valor del dólar del **BCV**. Pensado para integraciones rápidas vía Composer.
@@ -61,15 +75,13 @@ Paquete PHP/Laravel para consultar el valor del dólar del **BCV**. Pensado para
 - 🔗 Repositorio: [kaizerenrique/Consultabcv](https://github.com/kaizerenrique/Consultabcv)
 
 ### 🪪 cedulavenezuela
-Paquete PHP/Laravel para consultar datos del **CNE e IVSS**. Disponible en Packagist.
+Paquete PHP/Laravel para consultar datos de identificación en Venezuela.
+
+- ✅ **IVSS**: consulta operativa y funcional.
+- ⚠️ **CNE**: módulo históricamente disponible, pero **actualmente fuera de servicio** porque los datos de origen ya no son accesibles públicamente. Se mantiene el código como referencia.
 
 - 🔗 Repositorio: [kaizerenrique/cedulavenezuela](https://github.com/kaizerenrique/cedulavenezuela)
 - 📦 Packagist: [ver paquete](https://packagist.org/packages/kaizerenrique/cedulavenezuela)
-
-### 🤖 Bots de Discord
-Automatizaciones en **Python** para gestión de gremios: cofres, cuentas, reequipos y tareas administrativas.
-
-- 🔗 Repositorio: [kaizerenrique/...](https://github.com/kaizerenrique?tab=repositories)
 
 ---
 
@@ -101,8 +113,8 @@ Automatizaciones en **Python** para gestión de gremios: cofres, cuentas, reequi
 ¿Trabajamos juntos o tienes alguna consulta?
 
 - GitHub: [@kaizerenrique](https://github.com/kaizerenrique/)
-- LinkedIn: [TU_LINKEDIN](www.linkedin.com/in/oliverenriquegomez/)
-- Email: [TU_CORREO](mailto:[kayserenrique@gmail.com])
+- LinkedIn: [oliverenriquegomez](https://www.linkedin.com/in/oliverenriquegomez/)
+- Email: [kayserenrique@gmail.com](mailto:kayserenrique@gmail.com)
 
 ---
 
