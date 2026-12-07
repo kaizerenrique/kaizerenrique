@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hola, soy Kaizer Enrique
+# 👋 Hola, soy Oliver Gomez
 
 ### Backend Developer & Linux SysAdmin
 
